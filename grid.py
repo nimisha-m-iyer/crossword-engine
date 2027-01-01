@@ -67,7 +67,7 @@ class Grid:
                         "row": w["row"] + 1, "col": w["col"] + 1})
         return out
 
-def build(candidates, n_words=8, tries=3000, seed=0):
+def build(candidates, n_words=8, tries=3000, seed=0, quota=None):
     """Try many random orders; keep the full grid with the most crossings."""
     rng = random.Random(seed)
     pool = [c for c in candidates
@@ -83,6 +83,11 @@ def build(candidates, n_words=8, tries=3000, seed=0):
                 break
             if item["answer"] in seen:
                 continue
+            # quota = how many words of each group the creator wants.
+            if quota is not None:
+                used = sum(w["group"] == item["group"] for w in grid.words)
+                if used >= quota.get(item["group"], 0):
+                    continue
             opts = list(grid.options(item["answer"]))
             if not opts:
                 continue
