@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-5",
+ "news_date": "2026-12-30",
+ "grid": [
+  "#####T###",
+  "#####E###",
+  "SWARAS#R#",
+  "A##O#L#U#",
+  "VARSHA#P#",
+  "E##A###E#",
+  "R##RUBBER",
+  "I##I#####",
+  "##CONWAY#"
+ ],
+ "words": [
+  {
+   "answer": "TESLA",
+   "clue": "The automaker whose door handles are currently under a probe covering 3.7 million vehicles.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "U.S. regulator expands Tesla door handle probe to 3.7 million vehicles",
+    "url": "https://www.thehindu.com/sci-tech/technology/us-regulator-expands-tesla-door-handle-probe-to-37-million-vehicles/article71871211.ece",
+    "published_date": "2026-12-30"
+   },
+   "row": 1,
+   "col": 6,
+   "direction": "down",
+   "id": "1D"
+  },
+  {
+   "answer": "SWARAS",
+   "clue": "The musical element that appeared to be the mascot of N.J. Nandhini's concert.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Swaras lent vibrancy to N.J. Nandhini’s concert",
+    "url": "https://www.thehindu.com/entertainment/music/nj-nandini-concert-parthasarathy-swami-sabha-review/article71868590.ece",
+    "published_date": "2026-12-30"
+   },
+   "row": 3,
+   "col": 1,
+   "direction": "across",
+   "id": "2A"
+  },
+  {
+   "answer": "SAVERI",
+   "clue": "The raga in which Srivathsan performed a brief alapana before moving to other ragas.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Srivathsan explores new possibilities in Swati Tirunal’s celebrated ragamalika kriti",
+    "url": "https://www.thehindu.com/entertainment/music/srivathsan-ragam-tanam-pallavi-mudhra-concerts-2026/article71858939.ece",
+    "published_date": "2026-12-30"
+   },
+   "row": 3,
+   "col": 1,
+   "direction": "down",
+   "id": "2D"
+  },
+  {
+   "answer": "ROSARIO",
+   "clue": "The horse that moved impressively in the 1800m race.",
+   "topic": "sports",
+   "source": {
+    "title": "Mumbai track: Rosario pleases",
+    "url": "https://www.thehindu.com/sport/races/mumbai-track-rosario-pleases/article71872711.ece",
+    "published_date": "2026-12-30"
+   },
+   "row": 3,
+   "col": 4,
+   "direction": "down",
+   "id": "3D"
+  },
+  {
+   "answer": "RUPEE",
+   "clue": "The local currency unit that fell 5 paise to settle at 93.68 against the U.S. dollar.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Rupee falls 5 paise to close at 93.68 against U.S. dollar",
+    "url": "https://www.thehindu.com/business/Industry/rupee-falls-5-paise-to-close-at-9368-against-us-dollar/article71872495.ece",
+    "published_date": "2026-12-30"
+   },
+   "row": 3,
+   "col": 8,
+   "direction": "down",
+   "id": "4D"
+  },
+  {
+   "answer": "VARSHA",
+   "clue": "The actress starring in the interactive horror thriller Iruvam.",
+   "topic": "entertainment",
+   "source": {
+    "title": "‘Iruvam’: Varsha Bollamma's interactive horror allows users to participate in the thrill",
+    "url": "https://www.thehindu.com/entertainment/movies/iruvam-varsha-bollamma-interactive-horror-manmar-games-manoj-annadurai/article71868542.ece",
+    "published_date": "2026-12-30"
+   },
+   "row": 5,
+   "col": 1,
+   "direction": "across",
+   "id": "5A"
+  },
+  {
+   "answer": "RUBBER",
+   "clue": "The commodity alongside coffee that exporters must ensure traceability for under the EUDR.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Rubber, coffee exporters brace for EU deforestation rules",
+    "url": "https://www.thehindu.com/business/rubber-coffee-exporters-brace-for-eu-deforestation-rules/article71871856.ece",
+    "published_date": "2026-12-30"
+   },
+   "row": 7,
+   "col": 4,
+   "direction": "across",
+   "id": "6A"
+  },
+  {
+   "answer": "CONWAY",
+   "clue": "The New Zealand opener who was run out for 19 runs.",
+   "topic": "sports",
+   "source": {
+    "title": "AUS vs NZ third Test: New Zealand denied historic series win against Australia due to rain",
+    "url": "https://www.thehindu.com/sport/cricket/australia-vs-new-zealand-third-test-day-5-updates/article71871293.ece",
+    "published_date": "2026-12-30"
+   },
+   "row": 9,
+   "col": 3,
+   "direction": "across",
+   "id": "7A"
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "1D",
+     "guess": "TESLA"
+    },
+    {
+     "word": "7A",
+     "guess": "CONWAY"
+    },
+    {
+     "word": "5A",
+     "guess": "VARSHA"
+    },
+    {
+     "word": "3D",
+     "guess": "ROSARIO"
+    },
+    {
+     "word": "6A",
+     "guess": "RUBBER"
+    },
+    {
+     "word": "4D",
+     "guess": "RUPEE"
+    },
+    {
+     "word": "2A",
+     "guess": "SWARAS"
+    },
+    {
+     "word": "2D",
+     "guess": "SRIVATH"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "5A",
+     "guess": "BOLRAMMA"
+    },
+    {
+     "word": "1D",
+     "guess": "TESLA"
+    },
+    {
+     "word": "2D",
+     "guess": "KAMBODHI"
+    },
+    {
+     "word": "2A",
+     "guess": "SWARAS"
+    },
+    {
+     "word": "4D",
+     "guess": "RUPEE"
+    },
+    {
+     "word": "6A",
+     "guess": "WOOD"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    },
+    {
+     "word": "3D",
+     "guess": "RACEHORSE"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 3
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "RUBBER"
+    },
+    {
+     "word": "4D",
+     "guess": "RUPEE"
+    },
+    {
+     "word": "1D",
+     "guess": "TESLA"
+    },
+    {
+     "word": "5A",
+     "guess": "VARSHA"
+    },
+    {
+     "word": "2A",
+     "guess": "SWARAS"
+    },
+    {
+     "word": "2D",
+     "guess": "SRIVAT"
+    },
+    {
+     "word": "3D",
+     "guess": "RISER"
+    },
+    {
+     "word": "7A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

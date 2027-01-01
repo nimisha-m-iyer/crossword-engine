@@ -1,0 +1,232 @@
+{
+ "puzzle_id": "round-3",
+ "news_date": "2026-12-28",
+ "grid": [
+  "###COTTON",
+  "#V###H###",
+  "MISTRAL##",
+  "#D###K#M#",
+  "MAST#U#E#",
+  "#R###RBI#",
+  "#B#####T#",
+  "#H#####Y#",
+  "#ARDIAN##"
+ ],
+ "words": [
+  {
+   "answer": "COTTON",
+   "clue": "The surname of the key Republican backer of the bill in the Senate.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+    "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+    "published_date": "2026-12-28"
+   },
+   "row": 1,
+   "col": 4,
+   "direction": "across",
+   "id": "1A"
+  },
+  {
+   "answer": "THAKUR",
+   "clue": "The surname of the BJP MP who raised questions about fraudulent loan apps.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Loan app fraud surges; RBI cancels licences of eight NBFCs: FM informs Parliament",
+    "url": "https://www.thehindu.com/business/loan-app-fraud-surges-rbi-cancels-licences-of-eight-nbfcs-fm-informs-parliament/article71865183.ece",
+    "published_date": "2026-12-28"
+   },
+   "row": 1,
+   "col": 6,
+   "direction": "down",
+   "id": "2D"
+  },
+  {
+   "answer": "VIDARBHA",
+   "clue": "One of the two teams occupying the first spot in Group A.",
+   "topic": "sports",
+   "source": {
+    "title": "Hazare Trophy: Four teams in the race for two qualifying spots in Group A",
+    "url": "https://www.thehindu.com/sport/cricket/hazare-trophy-four-teams-in-the-race-for-two-qualifying-spots-in-group-a/article71865325.ece",
+    "published_date": "2026-12-28"
+   },
+   "row": 2,
+   "col": 2,
+   "direction": "down",
+   "id": "3D"
+  },
+  {
+   "answer": "MISTRAL",
+   "clue": "The French AI startup that suffered a security incident affecting its sandboxes.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "France's Mistral says security incident hit sandboxes",
+    "url": "https://www.thehindu.com/sci-tech/technology/frances-mistral-says-security-incident-hit-sandboxes/article71863864.ece",
+    "published_date": "2026-12-28"
+   },
+   "row": 3,
+   "col": 1,
+   "direction": "across",
+   "id": "4A"
+  },
+  {
+   "answer": "MEITY",
+   "clue": "The acronym for the Ministry of Electronics and Information Technology working with RBI.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Loan app fraud surges; RBI cancels licences of eight NBFCs: FM informs Parliament",
+    "url": "https://www.thehindu.com/business/loan-app-fraud-surges-rbi-cancels-licences-of-eight-nbfcs-fm-informs-parliament/article71865183.ece",
+    "published_date": "2026-12-28"
+   },
+   "row": 4,
+   "col": 8,
+   "direction": "down",
+   "id": "5D"
+  },
+  {
+   "answer": "MAST",
+   "clue": "The surname of the key Republican backer of the bill in the House.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Donald Trump won’t sign China AI chip Bill but will let it become law",
+    "url": "https://www.thehindu.com/news/international/donald-trump-wont-sign-china-ai-chip-bill-but-will-let-it-become-law/article71863136.ece",
+    "published_date": "2026-12-28"
+   },
+   "row": 5,
+   "col": 1,
+   "direction": "across",
+   "id": "6A"
+  },
+  {
+   "answer": "RBI",
+   "clue": "The acronym for the Reserve Bank of India which issued authentication directions.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+    "url": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+    "published_date": "2026-12-28"
+   },
+   "row": 6,
+   "col": 6,
+   "direction": "across",
+   "id": "7A"
+  },
+  {
+   "answer": "ARDIAN",
+   "clue": "The French investment manager that reported a cybersecurity incident earlier this month.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "France's Mistral says security incident hit sandboxes",
+    "url": "https://www.thehindu.com/sci-tech/technology/frances-mistral-says-security-incident-hit-sandboxes/article71863864.ece",
+    "published_date": "2026-12-28"
+   },
+   "row": 9,
+   "col": 2,
+   "direction": "across",
+   "id": "8A"
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "MISTRAL"
+    },
+    {
+     "word": "3D",
+     "guess": "VIDARBA"
+    },
+    {
+     "word": "2D",
+     "guess": "SARMA"
+    },
+    {
+     "word": "5D",
+     "guess": "MEITI"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 1
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "MISTRAL"
+    },
+    {
+     "word": "3D",
+     "guess": "MADRAS"
+    },
+    {
+     "word": "8A",
+     "guess": "AXIS"
+    },
+    {
+     "word": "2D",
+     "guess": "SARMA"
+    },
+    {
+     "word": "5D",
+     "guess": "MEITY"
+    },
+    {
+     "word": "7A",
+     "guess": "RBI"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 3
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "8A",
+     "guess": "ARDIAN"
+    },
+    {
+     "word": "4A",
+     "guess": "MISTRAL"
+    },
+    {
+     "word": "2D",
+     "guess": "THAKUR"
+    },
+    {
+     "word": "7A",
+     "guess": "RBI"
+    },
+    {
+     "word": "5D",
+     "guess": "MEITY"
+    },
+    {
+     "word": "1A",
+     "guess": "COTTON"
+    },
+    {
+     "word": "6A",
+     "guess": "MAST"
+    },
+    {
+     "word": "3D",
+     "guess": "MIDNA"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}

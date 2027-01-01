@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "round-1",
+ "news_date": "2026-12-23",
+ "grid": [
+  "#########",
+  "###ADAPT#",
+  "IOS#E#A##",
+  "#P##C#S##",
+  "REUTERS##",
+  "#N##M#IST",
+  "#A##B#T##",
+  "#I##E#O##",
+  "##TORONTO"
+ ],
+ "words": [
+  {
+   "answer": "ADAPT",
+   "clue": "The ability graduates need to develop for future challenges.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "JNTUA V-C urges SITAMS graduates to adapt to rapidly changing technologies",
+    "url": "https://www.thehindu.com/news/national/andhra-pradesh/jntua-v-c-urges-sitams-graduates-to-adapt-to-rapidly-changing-technologies/article71848785.ece",
+    "published_date": "2026-12-23"
+   },
+   "row": 2,
+   "col": 4,
+   "direction": "across",
+   "id": "1A"
+  },
+  {
+   "answer": "DECEMBER",
+   "clue": "Month when the article was published.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+    "url": "https://www.thehindu.com/sci-tech/technology/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack/article71847600.ece",
+    "published_date": "2026-12-23"
+   },
+   "row": 2,
+   "col": 5,
+   "direction": "down",
+   "id": "2D"
+  },
+  {
+   "answer": "PASSITON",
+   "clue": "The app Harsha Tej co-founded where he put his djembe up.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "The Bengaluru app where nothing is for sale",
+    "url": "https://www.thehindu.com/sci-tech/technology/passiton-bengaluru-app-where-nothing-is-for-sale/article71844054.ece",
+    "published_date": "2026-12-23"
+   },
+   "row": 2,
+   "col": 7,
+   "direction": "down",
+   "id": "3D"
+  },
+  {
+   "answer": "IOS",
+   "clue": "The operating system version where the security flaw may have targeted users.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+    "url": "https://www.thehindu.com/sci-tech/technology/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack/article71847600.ece",
+    "published_date": "2026-12-23"
+   },
+   "row": 3,
+   "col": 1,
+   "direction": "across",
+   "id": "4A"
+  },
+  {
+   "answer": "OPENAI",
+   "clue": "Company associated with Maddie Stone who reported the flaw.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+    "url": "https://www.thehindu.com/sci-tech/technology/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack/article71847600.ece",
+    "published_date": "2026-12-23"
+   },
+   "row": 3,
+   "col": 2,
+   "direction": "down",
+   "id": "5D"
+  },
+  {
+   "answer": "REUTERS",
+   "clue": "News organization that requested comment on the attack details.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+    "url": "https://www.thehindu.com/sci-tech/technology/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack/article71847600.ece",
+    "published_date": "2026-12-23"
+   },
+   "row": 5,
+   "col": 1,
+   "direction": "across",
+   "id": "6A"
+  },
+  {
+   "answer": "IST",
+   "clue": "Time zone abbreviation used in the publication date.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+    "url": "https://www.thehindu.com/sci-tech/technology/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack/article71847600.ece",
+    "published_date": "2026-12-23"
+   },
+   "row": 6,
+   "col": 7,
+   "direction": "across",
+   "id": "7A"
+  },
+  {
+   "answer": "TORONTO",
+   "clue": "City where the Munk School is located.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
+    "url": "https://www.thehindu.com/sci-tech/technology/apple-says-security-flaw-exploited-in-extremely-sophisticated-attack/article71847600.ece",
+    "published_date": "2026-12-23"
+   },
+   "row": 9,
+   "col": 3,
+   "direction": "across",
+   "id": "8A"
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "NOMADIC"
+    },
+    {
+     "word": "1A",
+     "guess": "ADAPT"
+    },
+    {
+     "word": "4A",
+     "guess": "IOS"
+    },
+    {
+     "word": "5D",
+     "guess": "APPLE"
+    },
+    {
+     "word": "8A",
+     "guess": "CITY"
+    },
+    {
+     "word": "2D",
+     "guess": "DECEMBER"
+    },
+    {
+     "word": "6A",
+     "guess": "REUTERS"
+    },
+    {
+     "word": "7A",
+     "guess": "IST"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "NOMADIC"
+    },
+    {
+     "word": "1A",
+     "guess": "ADAPT"
+    },
+    {
+     "word": "4A",
+     "guess": "IOS"
+    },
+    {
+     "word": "5D",
+     "guess": "APPLE"
+    },
+    {
+     "word": "8A",
+     "guess": "CITY"
+    },
+    {
+     "word": "2D",
+     "guess": "DECEMBER"
+    },
+    {
+     "word": "6A",
+     "guess": "REUTERS"
+    },
+    {
+     "word": "7A",
+     "guess": "IST"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "PASSITON"
+    },
+    {
+     "word": "4A",
+     "guess": "IOS"
+    },
+    {
+     "word": "1A",
+     "guess": "ADAPT"
+    },
+    {
+     "word": "5D",
+     "guess": "OPENAI"
+    },
+    {
+     "word": "6A",
+     "guess": "REUTERS"
+    },
+    {
+     "word": "8A",
+     "guess": "TORONTO"
+    },
+    {
+     "word": "2D",
+     "guess": "DECEMBER"
+    },
+    {
+     "word": "7A",
+     "guess": "IST"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 8
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "puzzle_id": "round-4",
+ "news_date": "2026-12-29",
+ "grid": [
+  "M###NIFTY",
+  "O####N###",
+  "D##DGFT##",
+  "INC##O###",
+  "#O###S###",
+  "#R###Y###",
+  "ATKINSON#",
+  "#J#######",
+  "SENSEX###"
+ ],
+ "words": [
+  {
+   "answer": "MODI",
+   "clue": "The surname of the Prime Minister mentioned in the article.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Health and education as job creators",
+    "url": "https://www.thehindu.com/business/Economy/health-and-education-as-job-creators/article71865097.ece",
+    "published_date": "2026-12-29"
+   },
+   "row": 1,
+   "col": 1,
+   "direction": "down",
+   "id": "1D"
+  },
+  {
+   "answer": "NIFTY",
+   "clue": "The name of the 50-share benchmark index mentioned in the article.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Stock markets rebound after falling in early trade",
+    "url": "https://www.thehindu.com/business/stock-markets-rebound-after-falling-in-early-trade/article71867514.ece",
+    "published_date": "2026-12-29"
+   },
+   "row": 1,
+   "col": 5,
+   "direction": "across",
+   "id": "2A"
+  },
+  {
+   "answer": "INFOSYS",
+   "clue": "One of the firms from the Sensex pack that quoted lower.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Stock markets rebound after falling in early trade",
+    "url": "https://www.thehindu.com/business/stock-markets-rebound-after-falling-in-early-trade/article71867514.ece",
+    "published_date": "2026-12-29"
+   },
+   "row": 1,
+   "col": 6,
+   "direction": "down",
+   "id": "3D"
+  },
+  {
+   "answer": "DGFT",
+   "clue": "The acronym for the department that notified the Registration Certificate mechanism.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Sugar stock limits relaxed until March 31, 2027",
+    "url": "https://www.thehindu.com/business/Industry/sugar-stock-limits-relaxed-until-march-31-2027/article71869633.ece",
+    "published_date": "2026-12-29"
+   },
+   "row": 3,
+   "col": 4,
+   "direction": "across",
+   "id": "4A"
+  },
+  {
+   "answer": "INC",
+   "clue": "The abbreviation used to describe a gathering of companies and organizations.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Health and education as job creators",
+    "url": "https://www.thehindu.com/business/Economy/health-and-education-as-job-creators/article71865097.ece",
+    "published_date": "2026-12-29"
+   },
+   "row": 4,
+   "col": 1,
+   "direction": "across",
+   "id": "5A"
+  },
+  {
+   "answer": "NORTJE",
+   "clue": "The name of the South African fast bowler mentioned in the headline.",
+   "topic": "sports",
+   "source": {
+    "title": "Nortje and Rabada lead South Africa to 191-run win over England to level test series",
+    "url": "https://www.thehindu.com/sport/cricket/nortje-and-rabada-lead-south-africa-to-191-run-win-over-england-to-level-test-series/article71870095.ece",
+    "published_date": "2026-12-29"
+   },
+   "row": 4,
+   "col": 2,
+   "direction": "down",
+   "id": "6D"
+  },
+  {
+   "answer": "ATKINSON",
+   "clue": "The name of the English batsman who scored 48 runs.",
+   "topic": "sports",
+   "source": {
+    "title": "Nortje and Rabada lead South Africa to 191-run win over England to level test series",
+    "url": "https://www.thehindu.com/sport/cricket/nortje-and-rabada-lead-south-africa-to-191-run-win-over-england-to-level-test-series/article71870095.ece",
+    "published_date": "2026-12-29"
+   },
+   "row": 7,
+   "col": 1,
+   "direction": "across",
+   "id": "7A"
+  },
+  {
+   "answer": "SENSEX",
+   "clue": "The full name of the 30-share benchmark index mentioned in the article.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Stock markets rebound after falling in early trade",
+    "url": "https://www.thehindu.com/business/stock-markets-rebound-after-falling-in-early-trade/article71867514.ece",
+    "published_date": "2026-12-29"
+   },
+   "row": 9,
+   "col": 1,
+   "direction": "across",
+   "id": "8A"
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "NORTE"
+    },
+    {
+     "word": "7A",
+     "guess": "SMITH"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 0
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": ""
+    },
+    {
+     "word": "4A",
+     "guess": "BFI"
+    },
+    {
+     "word": "7A",
+     "guess": "GIRIDDHAR"
+    },
+    {
+     "word": "5A",
+     "guess": "CORP"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 0
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "DGFT"
+    },
+    {
+     "word": "3D",
+     "guess": "BHARAT"
+    },
+    {
+     "word": "5A",
+     "guess": "INC"
+    },
+    {
+     "word": "1D",
+     "guess": "MODI"
+    },
+    {
+     "word": "2A",
+     "guess": "NIFTY"
+    },
+    {
+     "word": "8A",
+     "guess": "SENSEX"
+    },
+    {
+     "word": "6D",
+     "guess": "NORMAN"
+    },
+    {
+     "word": "7A",
+     "guess": "MARTIN"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 5
+  }
+ ]
+}

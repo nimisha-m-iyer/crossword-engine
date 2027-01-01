@@ -1,0 +1,248 @@
+{
+ "puzzle_id": "draft",
+ "news_date": "2026-12-31",
+ "grid": [
+  "##TRUMP#M",
+  "#####A##O",
+  "#APHELION",
+  "###U#A##T",
+  "###A#Y##E",
+  "#VANDALUR",
+  "#E#G#L##I",
+  "#L###A##O",
+  "SULEYMAN#"
+ ],
+ "words": [
+  {
+   "answer": "TRUMP",
+   "clue": "The U.S. President who backed the reinstatement of a former Nvidia CEO.",
+   "topic": "sports",
+   "source": {
+    "title": "Newsmakers of 2026",
+    "url": "https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece",
+    "published_date": "2026-12-31"
+   },
+   "row": 1,
+   "col": 3,
+   "direction": "across",
+   "id": "1A"
+  },
+  {
+   "answer": "MALAYALAM",
+   "clue": "The language of the cinema industry that faced a drought in 2026.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Top 5 Malayalam films of 2026: ‘Bethlehem Kudumba Unit,’ ‘Balan The Boy’, and more",
+    "url": "https://www.thehindu.com/entertainment/movies/top-5-best-malayalam-movies-of-2026-bethlehem-kudumba-unit-balan-the-boy/article71867981.ece",
+    "published_date": "2026-12-31"
+   },
+   "row": 1,
+   "col": 6,
+   "direction": "down",
+   "id": "2D"
+  },
+  {
+   "answer": "MONTERIO",
+   "clue": "A horse in fine trim that was pleased after its run.",
+   "topic": "sports",
+   "source": {
+    "title": "Bengaluru track: Ruler Of Hearts, Zariya and The Archer impress",
+    "url": "https://www.thehindu.com/sport/races/bengaluru-track-ruler-of-hearts-zariya-and-the-archer-impress/article71876567.ece",
+    "published_date": "2026-12-31"
+   },
+   "row": 1,
+   "col": 9,
+   "direction": "down",
+   "id": "3D"
+  },
+  {
+   "answer": "APHELION",
+   "clue": "A horse ridden by R. Pradeep that moved well on the inner sand.",
+   "topic": "sports",
+   "source": {
+    "title": "Bengaluru track: Ruler Of Hearts, Zariya and The Archer impress",
+    "url": "https://www.thehindu.com/sport/races/bengaluru-track-ruler-of-hearts-zariya-and-the-archer-impress/article71876567.ece",
+    "published_date": "2026-12-31"
+   },
+   "row": 3,
+   "col": 2,
+   "direction": "across",
+   "id": "4A"
+  },
+  {
+   "answer": "HUANG",
+   "clue": "One of the world's richest men and a powerful figure in technology.",
+   "topic": "sports",
+   "source": {
+    "title": "Newsmakers of 2026",
+    "url": "https://www.thehindu.com/news/national/newsmakers-of-2026/article71864029.ece",
+    "published_date": "2026-12-31"
+   },
+   "row": 3,
+   "col": 4,
+   "direction": "down",
+   "id": "5D"
+  },
+  {
+   "answer": "VANDALUR",
+   "clue": "The popular name for Arignar Anna Zoological Park.",
+   "topic": "entertainment",
+   "source": {
+    "title": "Tiger cubs, Chimpanzees and more: Vandalur Zoo beckons",
+    "url": "https://www.thehindu.com/entertainment/tiger-cubs-chimpanzees-and-more-vandalur-zoo-beckons/article71858674.ece",
+    "published_date": "2026-12-31"
+   },
+   "row": 6,
+   "col": 2,
+   "direction": "across",
+   "id": "6A"
+  },
+  {
+   "answer": "VELU",
+   "clue": "The DMK whip who spoke to reporters about the lodged complaints.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "DMK lodges breach of privilege complaints against Tamil Nadu Ministers Aadhav Arjuna, Nirmal Kumar",
+    "url": "https://www.thehindu.com/news/national/tamil-nadu/dmk-lodges-breach-of-privilege-complaints-against-tamil-nadu-ministers-aadhav-arjuna-nirmal-kumar/article71875914.ece",
+    "published_date": "2026-12-31"
+   },
+   "row": 6,
+   "col": 2,
+   "direction": "down",
+   "id": "6D"
+  },
+  {
+   "answer": "SULEYMAN",
+   "clue": "The AI chief who predicted a major rogue AI incident in 2027.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+    "url": "https://www.thehindu.com/sci-tech/technology/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/article71875171.ece",
+    "published_date": "2026-12-31"
+   },
+   "row": 9,
+   "col": 1,
+   "direction": "across",
+   "id": "7A"
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "4A",
+     "guess": "APHELION"
+    },
+    {
+     "word": "5D",
+     "guess": "HUANG"
+    },
+    {
+     "word": "1A",
+     "guess": "TRUMP"
+    },
+    {
+     "word": "7A",
+     "guess": "JENSEN"
+    },
+    {
+     "word": "3D",
+     "guess": "MONTERIO"
+    },
+    {
+     "word": "6A",
+     "guess": "ANANDNIKAR"
+    },
+    {
+     "word": "6D",
+     "guess": "AADHAV"
+    },
+    {
+     "word": "2D",
+     "guess": "MILNE"
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 4
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "6A",
+     "guess": "VANDALUR"
+    },
+    {
+     "word": "7A",
+     "guess": "SATYA"
+    },
+    {
+     "word": "2D",
+     "guess": "MALAYALAM"
+    },
+    {
+     "word": "6D",
+     "guess": "VENKA"
+    },
+    {
+     "word": "5D",
+     "guess": "BERNARD"
+    },
+    {
+     "word": "3D",
+     "guess": "WINNINGER"
+    },
+    {
+     "word": "1A",
+     "guess": "TRUMP"
+    },
+    {
+     "word": "4A",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 3
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "6D",
+     "guess": "VELU"
+    },
+    {
+     "word": "7A",
+     "guess": "SULEYMAN"
+    },
+    {
+     "word": "2D",
+     "guess": "TAMIL"
+    },
+    {
+     "word": "1A",
+     "guess": "TRUMP"
+    },
+    {
+     "word": "5D",
+     "guess": "ELON"
+    },
+    {
+     "word": "6A",
+     "guess": "VISAKA"
+    },
+    {
+     "word": "4A",
+     "guess": "BHANDARI"
+    },
+    {
+     "word": "3D",
+     "guess": ""
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 3
+  }
+ ]
+}

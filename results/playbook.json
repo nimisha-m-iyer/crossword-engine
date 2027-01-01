@@ -1,0 +1,13 @@
+{
+ "quota": {
+  "headline": 6,
+  "sports": 0,
+  "entertainment": 2,
+  "current_affairs": 0
+ },
+ "level": 1,
+ "lessons": [
+  "Ensure clues provide enough specific context to distinguish the target word from similar ones, avoiding ambiguity that prevents solvers from narrowing down options.",
+  "Ensure the clue explicitly defines unique characteristics of the answer rather than relying on obscure biographical details that require external knowledge."
+ ]
+}

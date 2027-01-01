@@ -1,0 +1,228 @@
+{
+ "puzzle_id": "round-2",
+ "news_date": "2026-12-24",
+ "grid": [
+  "#CONTRACT",
+  "######R##",
+  "R###V#T##",
+  "E#AMOLED#",
+  "A###Y#M##",
+  "C###A#I##",
+  "HUANG#SPY",
+  "####E####",
+  "DIVERTED#"
+ ],
+ "words": [
+  {
+   "answer": "CONTRACT",
+   "clue": "Action India's smartphone shipments are projected to take in 2027.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "India’s smartphone market forecast to decline 4% in 2027",
+    "url": "https://www.thehindu.com/sci-tech/technology/indias-smartphone-market-forecast-to-decline-4-in-2027/article71852160.ece",
+    "published_date": "2026-12-24"
+   },
+   "row": 1,
+   "col": 2,
+   "direction": "across",
+   "id": "1A"
+  },
+  {
+   "answer": "ARTEMIS",
+   "clue": "Mission where four astronauts travelled farther from Earth.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Tech Wrapped 2026 — A year of many firsts and failures",
+    "url": "https://www.thehindu.com/infographics/2026-12-23/tech-wrapped-2026-biggest-technology-updates-of-the-year/index.html",
+    "published_date": "2026-12-24"
+   },
+   "row": 1,
+   "col": 7,
+   "direction": "down",
+   "id": "2D"
+  },
+  {
+   "answer": "REACH",
+   "clue": "What most people could not do with current Nothing phone prices.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
+    "url": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece",
+    "published_date": "2026-12-24"
+   },
+   "row": 3,
+   "col": 1,
+   "direction": "down",
+   "id": "3D"
+  },
+  {
+   "answer": "VOYAGER",
+   "clue": "Farthest human-made object that reached one light-day away from Earth.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Tech Wrapped 2026 — A year of many firsts and failures",
+    "url": "https://www.thehindu.com/infographics/2026-12-23/tech-wrapped-2026-biggest-technology-updates-of-the-year/index.html",
+    "published_date": "2026-12-24"
+   },
+   "row": 3,
+   "col": 5,
+   "direction": "down",
+   "id": "4D"
+  },
+  {
+   "answer": "AMOLED",
+   "clue": "Type of display found on the Phone 4c.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
+    "url": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece",
+    "published_date": "2026-12-24"
+   },
+   "row": 4,
+   "col": 3,
+   "direction": "across",
+   "id": "5A"
+  },
+  {
+   "answer": "HUANG",
+   "clue": "CEO of Nvidia who discussed export restrictions.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nvidia CEO reiterates call for U.S. chip exports",
+    "url": "https://www.thehindu.com/sci-tech/technology/nvidia-ceo-reiterates-call-for-us-chip-exports/article71847598.ece",
+    "published_date": "2026-12-24"
+   },
+   "row": 7,
+   "col": 1,
+   "direction": "across",
+   "id": "6A"
+  },
+  {
+   "answer": "SPY",
+   "clue": "Role alleged for Alice Huang regarding Chinese access to chips.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nvidia CEO reiterates call for U.S. chip exports",
+    "url": "https://www.thehindu.com/sci-tech/technology/nvidia-ceo-reiterates-call-for-us-chip-exports/article71847598.ece",
+    "published_date": "2026-12-24"
+   },
+   "row": 7,
+   "col": 7,
+   "direction": "across",
+   "id": "7A"
+  },
+  {
+   "answer": "DIVERTED",
+   "clue": "Status of Nvidia processors used by Chinese entities.",
+   "topic": "current_affairs",
+   "source": {
+    "title": "Nvidia CEO reiterates call for U.S. chip exports",
+    "url": "https://www.thehindu.com/sci-tech/technology/nvidia-ceo-reiterates-call-for-us-chip-exports/article71847598.ece",
+    "published_date": "2026-12-24"
+   },
+   "row": 9,
+   "col": 1,
+   "direction": "across",
+   "id": "8A"
+  }
+ ],
+ "plays": [
+  {
+   "persona": "sports_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "BROKE"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    }
+   ],
+   "gave_up": true,
+   "words_solved": 0
+  },
+  {
+   "persona": "entertainment_fan",
+   "attempts": [
+    {
+     "word": "3D",
+     "guess": "BROKE"
+    },
+    {
+     "word": "6A",
+     "guess": ""
+    },
+    {
+     "word": "1A",
+     "guess": ""
+    },
+    {
+     "word": "5A",
+     "guess": "AMOLED"
+    },
+    {
+     "word": "7A",
+     "guess": "SELL"
+    },
+    {
+     "word": "8A",
+     "guess": "RESTRICTED"
+    },
+    {
+     "word": "2D",
+     "guess": "MARS"
+    },
+    {
+     "word": "4D",
+     "guess": "VOYAGER"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 2
+  },
+  {
+   "persona": "current_affairs_fan",
+   "attempts": [
+    {
+     "word": "4D",
+     "guess": "VOYAGER"
+    },
+    {
+     "word": "3D",
+     "guess": "LAUNCHED"
+    },
+    {
+     "word": "6A",
+     "guess": "HUANG"
+    },
+    {
+     "word": "2D",
+     "guess": "ARTEMIS"
+    },
+    {
+     "word": "7A",
+     "guess": "SPY"
+    },
+    {
+     "word": "8A",
+     "guess": "DIVERTED"
+    },
+    {
+     "word": "1A",
+     "guess": "CONTRACT"
+    },
+    {
+     "word": "5A",
+     "guess": "AMOLED"
+    }
+   ],
+   "gave_up": false,
+   "words_solved": 7
+  }
+ ]
+}
